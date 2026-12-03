@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="220" viewBox="0 0 620 220">
+  <rect x="1" y="1" width="618" height="218" rx="18" fill="#111b2b" stroke="#30445f" stroke-width="2"/>
+  <path d="M24 34H596" stroke="#30445f" stroke-width="1"/>
+  <circle cx="34" cy="34" r="5" fill="#7dd3c7"/>
+  <circle cx="52" cy="34" r="5" fill="#53657d"/>
+  <circle cx="70" cy="34" r="5" fill="#53657d"/>
+  <text x="32" y="91" fill="#f3f6fb" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700">IVY</text>
+  <text x="32" y="126" fill="#7dd3c7" font-family="monospace" font-size="16">PERSONAL AI DESKTOP ASSISTANT</text>
+  <text x="32" y="161" fill="#aebdd0" font-family="Arial, Helvetica, sans-serif" font-size="15">Cross-platform assistant • Tauri • Rust • Python</text>
+  <text x="584" y="194" text-anchor="end" fill="#8398b4" font-family="monospace" font-size="13">PROJECT / 001</text>
+</svg>
