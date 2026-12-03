@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#17243a"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6ea8fe" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#6ea8fe"/>
+      <stop offset="1" stop-color="#7dd3c7" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#9db7d8" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="340" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="24" fill="url(#grid)"/>
+  <circle cx="1030" cy="80" r="190" fill="#6ea8fe" opacity=".07"/>
+  <circle cx="1080" cy="250" r="130" fill="#7dd3c7" opacity=".06"/>
+  <path d="M64 274H1136" stroke="url(#line)" stroke-width="2"/>
+  <text x="78" y="104" fill="#91a9c7" font-family="monospace" font-size="18" letter-spacing="5">DEVELOPER PROFILE / 001</text>
+  <text x="72" y="190" fill="#f3f6fb" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="700">YUG MITTAL</text>
+  <text x="78" y="235" fill="#b8c7da" font-family="Arial, Helvetica, sans-serif" font-size="25">Building software with curiosity and intent.</text>
+  <text x="1118" y="310" text-anchor="end" fill="#7dd3c7" font-family="monospace" font-size="16" letter-spacing="3">NULL-PHANTOM</text>
+  <rect x="78" y="292" width="42" height="4" rx="2" fill="#7dd3c7"/>
+</svg>

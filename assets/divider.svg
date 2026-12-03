@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="130" viewBox="0 0 1200 130">
+  <path d="M0 65H1200" stroke="#30445f" stroke-width="2"/>
+  <path d="M0 65H420" stroke="#7dd3c7" stroke-width="2" opacity=".8"/>
+  <circle cx="600" cy="65" r="5" fill="#7dd3c7"/>
+  <path d="M780 65H1200" stroke="#8ab4f8" stroke-width="2" opacity=".6"/>
+</svg>
