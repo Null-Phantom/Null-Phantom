@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170">
-  <rect x="1" y="1" width="1198" height="168" rx="18" fill="#111b2b" stroke="#30445f" stroke-width="2"/>
-  <text x="38" y="58" fill="#91a9c7" font-family="monospace" font-size="16" letter-spacing="4">OPEN CHANNEL</text>
-  <text x="38" y="105" fill="#f3f6fb" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700">Have an idea or want to collaborate?</text>
-  <text x="38" y="139" fill="#aebdd0" font-family="Arial, Helvetica, sans-serif" font-size="18">Let’s build something useful.</text>
-  <path d="M1010 84H1140M1124 68L1140 84L1124 100" fill="none" stroke="#7dd3c7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>
